@@ -17,3 +17,5 @@ if (require.main === module) {
 }
 
 module.exports = { message };
+
+// 아무말
